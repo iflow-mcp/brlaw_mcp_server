@@ -1,5 +1,5 @@
 [project]
-name = "brlaw_mcp_server"
+name = "iflow-mcp_brlaw-mcp-server"
 description = "A MCP server for agent-based research on Brazilian law"
 authors = [{ name = "Pedro Roque de Mattia", email = "pedromattia@gmail.com" }]
 readme = "README.md"
